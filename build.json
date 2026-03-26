@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "language": "c++",
+  "standard": "c++23",
+  "entry_point": "main.cpp",
+  "defines": [],
+  "flags": [
+    "-Wall",
+    "-O2"
+  ],
+  "link_flags": [],
+  "output": "main.exe",
+  "compiler": "g++",
+  "platform": "win64",
+  "out_dir": "./",
+  "save_logs": true,
+  "save_manifest": false
+}

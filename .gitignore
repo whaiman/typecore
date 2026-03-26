@@ -1,0 +1,12 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+
+# Logs
+*.log
+
+# Compiler output
+compile.log
