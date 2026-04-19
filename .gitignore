@@ -1,3 +1,6 @@
+# Visual Studio Code
+.vscode/
+
 # Build artifacts
 *.exe
 *.obj
@@ -8,5 +11,8 @@
 # Logs
 *.log
 
-# Compiler output
-compile.log
+# RGCC config
+rgcc.yaml
+
+# dist/
+*dist/
