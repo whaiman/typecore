@@ -1,18 +1,19 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "language": "c++",
-  "standard": "c++23",
-  "entry_point": "main.cpp",
+  "standard": "c++17",
+  "entry_point": "./examples/basic.cpp",
   "defines": [],
   "flags": [
-    "-Wall",
-    "-O2"
+    "-Iinclude"
   ],
   "link_flags": [],
   "output": "main.exe",
   "compiler": "g++",
   "platform": "win64",
-  "out_dir": "./",
+  "target": null,
+  "sysroot": null,
+  "out_dir": "dist",
   "save_logs": true,
   "save_manifest": false
 }

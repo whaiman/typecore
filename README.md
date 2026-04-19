@@ -1,6 +1,6 @@
 # TypeCore
 
-A lightweight, header-only C++23 library for automatic runtime type detection from strings.
+A lightweight, header-only C++17 library for automatic runtime type detection from strings.
 
 ## Supported types
 
@@ -54,7 +54,7 @@ typecore::detect("???", true); // throws std::invalid_argument
 ### With g++ / clang++
 
 ```bash
-g++ -std=c++23 -Iinclude main.cpp -o main
+g++ -std=c++17 -Iinclude main.cpp -o main
 ```
 
 ### With [rgcc](https://github.com/whaiman/remote-compiler)
@@ -64,9 +64,9 @@ Add `-Iinclude` to your `build.json`:
 ```json
 {
   "language": "c++",
-  "std": "c++23",
+  "std": "c++17",
   "compiler": "g++",
-  "flags": ["-Wall", "-O2", "-Iinclude"],
+  "flags": ["-Iinclude"],
   "output": "main.exe"
 }
 ```
